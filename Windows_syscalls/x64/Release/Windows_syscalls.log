@@ -1,0 +1,6 @@
+﻿  Assembling src\syscalls.asm...
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(1394,5): warning MSB8012: TargetName(\bin\Windows_syscalls) does not match the Linker's OutputFile property value (Windows_syscalls). This may cause your project to build incorrectly. To correct this, please make sure that $(OutDir), $(TargetName) and $(TargetExt) property values match the value specified in %(Link.OutputFile).
+invoker.obj : error LNK2001: unresolved external symbol __imp___acrt_iob_func
+invoker.obj : error LNK2001: unresolved external symbol __imp___stdio_common_vfprintf
+LINK : error LNK2001: unresolved external symbol NtProcessStartup
+C:\experimenting\WIN_API\Windows_Syscalls\x64\Release\\bin\Windows_syscalls.exe : fatal error LNK1120: 3 unresolved externals

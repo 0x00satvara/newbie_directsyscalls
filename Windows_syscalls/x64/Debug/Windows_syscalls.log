@@ -1,0 +1,8 @@
+﻿  invoker.c
+  main.c
+C:\experimenting\WIN_API\Windows_Syscalls\src\invoker.c(16,9): warning C4047: 'return': 'NTSTATUS' differs in levels of indirection from 'void *'
+C:\experimenting\WIN_API\Windows_Syscalls\src\invoker.c(33,9): warning C4047: 'return': 'NTSTATUS' differs in levels of indirection from 'void *'
+  Generating Code...
+C:\experimenting\WIN_API\Windows_Syscalls\src\invoker.c(20,1): warning C4715: 'NtOpenProcess': not all control paths return a value
+C:\experimenting\WIN_API\Windows_Syscalls\src\invoker.c(37,1): warning C4715: 'NtAllocateVirtualMemory': not all control paths return a value
+  Windows_syscalls.vcxproj -> C:\experimenting\WIN_API\Windows_Syscalls\x64\Debug\Windows_syscalls.exe
